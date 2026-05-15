@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460461744337",
+    "project_id": "katinatapp2",
+    "storage_bucket": "katinatapp2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460461744337:android:861b2bbdae84ef83f0a5f0",
+        "android_client_info": {
+          "package_name": "com.example.katinat_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_jeiTr-vHlhOU30b_-a7eisOF89pXUoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
